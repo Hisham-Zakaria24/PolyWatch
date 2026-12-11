@@ -8,3 +8,4 @@ module.exports = {
     return [{ source: '/api/:path*', destination: `${GATEWAY}/api/:path*` }];
   },
 };
+
